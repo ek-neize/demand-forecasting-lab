@@ -1,5 +1,7 @@
 # Demand Forecasting Lab
 
+[![ci](https://github.com/ek-neize/demand-forecasting-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/ek-neize/demand-forecasting-lab/actions/workflows/ci.yml)
+
 Global deep-learning demand forecasting with rolling-origin backtesting, Ray parallelism,
 causal promotion-lift estimation and SHAP explainability.
 
